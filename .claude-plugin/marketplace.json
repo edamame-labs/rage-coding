@@ -1,0 +1,14 @@
+{
+  "name": "rage-coding-local",
+  "owner": {
+    "name": "Rage Coding"
+  },
+  "plugins": [
+    {
+      "name": "rage-coding",
+      "source": "./",
+      "description": "Eighteen xQc-inspired coding skills and a shared entry point."
+    }
+  ],
+  "description": "Local collection of xQc-inspired coding workflows."
+}

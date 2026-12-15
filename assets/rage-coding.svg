@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 638 94" width="638" height="94" role="img" aria-labelledby="title">
+  <title id="title">Rage Coding</title>
+  <defs>
+    <linearGradient id="heat" gradientUnits="userSpaceOnUse" x2="602">
+      <stop stop-color="#ff9825"/>
+      <stop offset=".34" stop-color="#ff4038"/>
+      <stop offset=".6" stop-color="#f33583"/>
+      <stop offset="1" stop-color="#8457ff"/>
+    </linearGradient>
+    <g id="letters" fill-rule="evenodd">
+      <path d="M0 0H44L54 10V34L44 44 56 68H35L25 46H19V68H0ZM19 16V30H35V16Z"/>
+      <path transform="translate(61)" d="M0 68V12L12 0H42L54 12V68H35V48H19V68ZM19 17V32H35V17Z"/>
+      <path transform="translate(122)" d="M0 12 12 0H54V17H19V51H36V41H27V27H54V68H12L0 56Z"/>
+      <path transform="translate(183)" d="M0 0H51V16H19V26H46V41H19V52H51V68H0Z"/>
+      <path transform="translate(261)" d="M0 12 12 0H52V18H19V50H52V68H12L0 56Z"/>
+      <path transform="translate(320)" d="M0 12 12 0H43L55 12V56L43 68H12L0 56ZM19 17V51H36V17Z"/>
+      <path transform="translate(382)" d="M0 0H41L55 14V54L41 68H0ZM19 17V51H36V17Z"/>
+      <path d="M444 0H464V68H444Z"/>
+      <path transform="translate(471)" d="M0 0H18L38 34V0H56V68H38L18 34V68H0Z"/>
+      <path transform="translate(534)" d="M0 12 12 0H54V17H19V51H36V41H27V27H54V68H12L0 56Z"/>
+    </g>
+    <mask id="face"><use xlink:href="#letters" fill="white"/></mask>
+  </defs>
+  <g transform="translate(28 9) skewX(-12)">
+    <use xlink:href="#letters" y="6" fill="#291538" stroke="#291538" stroke-width="5" stroke-linejoin="round"/>
+    <use xlink:href="#letters" fill="#291538" stroke="#291538" stroke-width="4"/>
+    <rect width="590" height="68" fill="url(#heat)" mask="url(#face)"/>
+  </g>
+</svg>

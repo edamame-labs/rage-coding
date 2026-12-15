@@ -1,0 +1,9 @@
+{
+  "name": "rage-coding",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Eighteen standalone xQc-inspired skills for creative exploration, parallel coding and verification, plus the Rage Coding entry point.",
+  "author": {
+    "name": "Rage Coding"
+  }
+}
