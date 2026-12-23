@@ -12,8 +12,12 @@ Get one representative example working end to end. Inspect it in the actual sett
 
 Stop when the requested standard is met or further work would require expanding the brief. Show the improvement and any remaining limitation. The phrase signals ambition within the current budget and permissions.
 
+For **enhance**, use a glossary to name the problem. For instance, if a wheel looks suspended, inspect contact shadows at the tire before changing materials. Compare the same frame and check frame time where available. Skip unrelated terms. For a gameplay brief, spend the deepest effort on the core interaction first, such as balance and recovery before scenery. Keep model and billing settings unchanged unless explicitly authorized.
+
 ## 把它做精 · 中文
 
 「把车库做精，拉近看车也要经得起推敲。」
 
 锁定最能看出质量的场景，先做好一个样本。在相同条件下比较改进，再推广到已约定的范围。
+
+`enhance` 从画面里挑一个能验证的问题。轮胎像飘着，就先查接触阴影，再用同一机位对比。做玩法时优先打磨核心操作。

@@ -27,6 +27,20 @@ After direct installation, use `/skill-name` in Claude Code or Grok Build and `$
 
 Using the Claude Code plugin? Look for the namespaced command in the `/` menu, such as `/rage-coding:zerg-it`.
 
+## Five shortcuts for the shared entry point
+
+These are arguments to `rage-coding`. Installing that skill alone is enough. Use `/rage-coding observe` after direct installation in Claude Code or try these Codex examples.
+
+| Example | Result |
+| --- | --- |
+| `$rage-coding observe How long does the wheel coast after release in my clip?` | Timestamped observations only |
+| `$rage-coding yoink Match that coast time. Keep steering unchanged.` | Compare runs under the same conditions and review the best version |
+| `$rage-coding enhance The tires look like they float.` | Check a likely cause such as contact shadows and compare frames |
+| `$rage-coding sweatshop Show the latest work at each desk.` | Inspect existing tasks and their outputs without starting workers |
+| `$rage-coding hypercook Match the coasting and lighting in my clip.` | Tune motion and visuals together until the target is met or improvement stalls |
+
+Adapted from research notes on the [Dec 22 video](https://www.youtube.com/watch?v=8JgklFfu6uU&t=2580s). We haven't independently verified the full transcript or original skill files.
+
 ## Try the translator
 
 Use the same commands in English or Mandarin. Example rewrite:

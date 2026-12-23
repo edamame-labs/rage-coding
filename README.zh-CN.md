@@ -27,6 +27,20 @@
 
 通过 Claude Code 插件安装时，在 `/` 菜单里选择带插件名的命令，例如 `/rage-coding:zerg-it`。
 
+## 总入口的五个口令
+
+这五个词是 `rage-coding` 的参数，单装总入口就能用。Claude Code 直接安装后可用 `/rage-coding observe`，Codex 示例见下表。
+
+| 示例 | 做到哪一步 |
+| --- | --- |
+| `$rage-coding observe 看这段录像里松手后车轮滑了多久。` | 标出时间点和观察结果，到此停手 |
+| `$rage-coding yoink 按刚才的滑行时间调这辆车，转向别动。` | 同条件反复对比，保留最佳版并复核 |
+| `$rage-coding enhance 轮胎看起来悬空了。` | 针对接触阴影等具体问题做前后对比 |
+| `$rage-coding sweatshop 看看各工位的最新成果。` | 展示已有任务和证据，不启动新助手 |
+| `$rage-coding hypercook 对照我的样片调滑行和光影。` | 在同一轮对照中兼顾手感和画面，没改善就停 |
+
+口令根据 [12 月 22 日视频](https://www.youtube.com/watch?v=8JgklFfu6uU&t=2580s)的研究笔记改编，未独立核对完整字幕或原始技能文件。
+
 ## 把吐槽翻成需求
 
 同一套命令支持中英文。下面是改写示例。
